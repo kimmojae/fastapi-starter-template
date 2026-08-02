@@ -4,6 +4,7 @@ FastAPI + SQLAlchemy 기반 스타터 템플릿. 도메인 분리형 구조.
 
 ## 기술 스택
 
+- Python 3.14
 - FastAPI + Uvicorn
 - SQLAlchemy 2.0 (async)
 - PostgreSQL + asyncpg
